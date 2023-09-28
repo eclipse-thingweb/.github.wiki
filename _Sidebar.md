@@ -1,3 +1,4 @@
 - [Home](https://github.com/eclipse-thingweb/.github/wiki)
 - [Meetings](https://github.com/eclipse-thingweb/.github/wiki/Meetings)
-  - [Committer Meeting](https://github.com/eclipse-thingweb/.github/wiki/Committer-Meeting-%E2%80%90-22.09.2023)
+  - [Committer Meeting 29.09.2023](https://github.com/eclipse-thingweb/.github/wiki/Committer-Meeting-%E2%80%90-29.09.2023)
+  - [Committer Meeting 22.09.2023](https://github.com/eclipse-thingweb/.github/wiki/Committer-Meeting-%E2%80%90-22.09.2023)
