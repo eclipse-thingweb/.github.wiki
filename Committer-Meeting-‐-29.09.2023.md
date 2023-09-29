@@ -1,4 +1,12 @@
-Agenda:
+## Attendees
+
+- Ege Korkan
+- Daniel Peintner
+- Cristiano Aguzzi
+- Jan Romann
+
+## Agenda
+
 - Project Lead Election: Awaiting PMC approval
 - Creating eclipse-thingweb/thingweb for wiki, discussion and similar stuff. Keeping this repo only for GitHub settings. Why: More aligned with other projects on GitHub. Examples: https://github.com/nodejs/.github, https://github.com/python/.github and will be more clear to outsiders. Opinions?
   - First create the repo called "thingweb" with discussion, transfer one discussion and wiki there, then disable discussions on .github and source repo for discussions there.
