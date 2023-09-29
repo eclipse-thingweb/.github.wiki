@@ -7,7 +7,7 @@ Agenda:
   - dart_wot: https://github.com/namib-project/dart_wot
     - Falko Galperin might be interested in becoming a committer. We need to talk further about his involvement in the project.
     - See what happened to Playground: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3205, any issue needs a ping to leads (https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3131), License-check: https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/issues/8571
-    - Naming? dart_wot or dart-wot ? Underscore is used in dart ecosystem. Maybe the repo can be with `-` but the package has `_` but that would be weird for its users.
+    - Naming? dart_wot or dart-wot ? Underscore is used in dart ecosystem (see [here](https://dart.dev/tools/pub/pubspec#name)). Maybe the repo can be with `-` but the package has `_` but that would be weird for its users.
   - Discussion: What about other TDDs?
     - Zion from VAIMEE: Cristiano to elaborate on this further. TS-based, Postgres-based, JSON Path
     - Naming: How should we name them? TDD is not necessarily understood by outsiders, explaining it in the description is needed. 
